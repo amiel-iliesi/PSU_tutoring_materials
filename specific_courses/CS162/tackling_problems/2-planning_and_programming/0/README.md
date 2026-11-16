@@ -158,6 +158,11 @@ function prototyping, and program structuring. Now (and **only** now that I've
 done this planning) it's time to start work on our program basics. I've done 
 the preliminary work outlined here in `./source_code/`.
 
+Note: to further clarify the relationships between the pieces we just came up 
+with, I've drawn up a diagram which illustrates the dependencies between the 
+components we just drafted. We should generally start implementation work from 
+the bottom-up, on the parts that have the fewest dependencies.
+
 ## Post Code Writing Thoughts
 
 After writing the code, I've returned here to document my progress and thoughts.
