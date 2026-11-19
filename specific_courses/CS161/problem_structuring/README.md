@@ -165,7 +165,7 @@ Create the function prototypes you need and document their usage. Put in menus
 to structure your input and output. Create the skeleton for your code but hold 
 off on implementations.
 
-This step will be to creat the skeleton for your code. It's at this step that 
+This step will be to create the skeleton for your code. It's at this step that 
 any glaringly obvious misses in the planning step come up.
 
 We might have missed some obvious helper functions we need, or missed some part 
@@ -248,7 +248,7 @@ happen, or we can just plain forget sub-steps that we now have to implement.
 Coding is the same way, so we should do the same, and amend our plans to 
 incorporate new information.
 
-As write your code for the first time, make note of any gaps in the plan. 
+As you write your code for the first time, make note of any gaps in the plan. 
 Revisit and revise step 2: the plan, to account for the newfound steps. Then 
 revisit and revise step 3: the program structure. Finally any additions we make 
 should be tested. We can go over how to do that in a bit though.
@@ -280,10 +280,10 @@ This is as simple as running the code exclusively on the new pieces, and making
 sure the output matches what you expect.
 
 Make sure that you test edge cases, make sure that weird behavior or input 
-breaks your program. If you test your program well, you can move forward with 
-the confidence that your program foundation is now strong. It's stressful and 
-can bite you in the rear--if you write a program with a shoddy foundation. Bugs 
-will spring out of nowhere, and progress will grind to a halt. This idea of 
+doesn't break your program. If you test your program well, you can move forward 
+with the confidence that your program foundation is now strong. It's stressful 
+and  can bite you in the rear--if you write a program with a shoddy foundation. 
+Bugs will spring out of nowhere, and progress will grind to a halt. This idea of 
 quickly moving forward and not testing things is called "tech debt", and I 
 strongly urge you to look it up for some real world examples on how this type 
 of thing goes wrong.
