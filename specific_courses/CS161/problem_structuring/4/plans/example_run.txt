@@ -1,0 +1,73 @@
+Main Menu:
+1. Play game.
+2. Quit.
+>>> asdf
+*** enter 1 or 2
+>>> 1
+
+Frame 1: bowl 1
+>>> pins hit: 3
+
+Frame 1: bowl 2
+>>> pins hit: 2
+
+Scores:
+3|2 (5)
+
+Frame 2: bowl 1
+>>> pins hit: 10
+
+Scores:
+3|2 (5), X (*)
+
+Frame 3: bowl 1
+>>> pins hit: 4
+
+Frame 3: bowl 2
+>>> pins hit: 3
+
+Scores:
+3|2 (5), X (22), 4|3 (29)
+
+Frame 4: bowl 1
+>>> pins hit: 0
+
+Frame 4: bowl 2
+>>> pins hit: 10
+
+Scores:
+3|2 (5), X (22), 4|3 (29), -|/ (*)
+
+Frame 5: bowl 1:
+>>> pins hit: 0
+
+Frame 5: bowl 2:
+>>> pins hit: 3
+
+Scores:
+3|2 (5), X (22), 4|3 (29), -|/ (39), -|3 (42)
+
+<SKIPPING AHEAD...>
+
+Frame 10: bowl 1:
+>>> pins hit: 11
+*** please enter: 1-10
+>>> pins hit: asdf
+*** please enter: 1-10
+>>> pins hit: 10
+
+Frame 10: bowl 2:
+>>> pins hit: 10
+
+Frame 10: bowl 3:
+>>> pins hit: 10
+
+Scores:
+3|2 (5), X (22), 4|3 (29), -|/ (39), -|3 (42), 3|5 (50), X (70), -|/ (88), 8/1 (97), X|X|X (127)
+
+Final Score: 127
+
+Main Menu:
+1. Play game.
+2. Quit.
+>>> 2

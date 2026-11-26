@@ -27,7 +27,7 @@ options. Kind of like a dropdown in a website.)
 
 ## Special Variables
 
-* Last known score index. This will keep track of where we sould restart score 
+* Last known score index. This will keep track of where we should restart score 
 calculation from, since we need to pause calculation at times due to strikes 
 and spares.
 

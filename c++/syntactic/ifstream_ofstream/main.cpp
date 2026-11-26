@@ -88,7 +88,7 @@ void read_from_file(const char * FILENAME, vector<Person>& people)
 	if (not infile) { return; } // no file to read from
 	
 	while (true) {
-		infile.peek();
+		infile.peek(); // read std::basic_ios<CharT,Traits>::eof NOTES SECTION
 		if (infile.eof()) { break; } // is the next line empty?
 
 		{ // local scope lets us use a reference for nice nicknaming :) *
