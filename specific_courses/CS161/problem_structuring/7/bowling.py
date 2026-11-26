@@ -232,16 +232,7 @@ def run_frame_last(scores: list[Optional[int]],
             pins_remaining = 10
 
     # 4. update scores.
-    # 4.a. update all deferred scores, up to current score.
-    next_score_index = calculate_score(scores,
-                                       bowls,
-                                       8,
-                                       next_score_index)
-
-    if scores[8] is None:
-        raise ValueError('Failed to update previous scores for final frame.')
-
-    scores[9] = scores[8] + sum(bowls[9])
+    calculate_score_last_frame(scores, bowls, next_score_index)
 
 
 # ✅ Tested
